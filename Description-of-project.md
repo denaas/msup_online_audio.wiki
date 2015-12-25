@@ -17,9 +17,9 @@
 ##  Особенности реализации крипточасти
 
 1. Используется 
-* Microsoft Enhanced Cryptographic Provider
-* Provider type: PROV_RSA_FULL
-* Provider name: MS_ENHANCED_PROV
-* RC4 stream encryption algorithm
+Microsoft Enhanced Cryptographic Provider;
+Provider type: PROV_RSA_FULL;
+Provider name: MS_ENHANCED_PROV;
+RC4 stream encryption algorithm;
 2. Пароль также хэшируется на клиенте.
 3. Ключ шифрования вырабатывается по строке хэша пароля на сервере и на клиенте параллельно. 
